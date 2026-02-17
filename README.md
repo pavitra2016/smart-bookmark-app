@@ -35,7 +35,8 @@ A simple full-stack bookmark manager built with Next.js App Router and Supabase.
 - Enabled realtime using publication SQL
 
 ## Live Demo
-PASTE_YOUR_VERCEL_URL
+https://smart-bookmark-86c7136fu-pavitra2016s-projects.vercel.app
+
 
 ## GitHub Repo
 https://github.com/pavitra2016/smart-bookmark-app
