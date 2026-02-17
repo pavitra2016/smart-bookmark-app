@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Smart Bookmark App
 
-## Getting Started
+A simple full-stack bookmark manager built with Next.js App Router and Supabase.
 
-First, run the development server:
+## Features
+- Google OAuth Login
+- Add & Delete Bookmarks
+- Private bookmarks per user
+- Realtime updates across tabs
+- Responsive UI with Tailwind CSS
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Tech Stack
+- Next.js (App Router)
+- Supabase Auth
+- Supabase Database
+- Supabase Realtime
+- Tailwind CSS
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How It Works
+- Users log in using Google OAuth.
+- Each bookmark is saved with the logged-in user's ID.
+- Row Level Security ensures users only access their own bookmarks.
+- Supabase Realtime listens to database changes and updates UI instantly.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Challenges Faced
+- Configuring Google OAuth with Supabase  
+- Handling authentication callbacks in Next.js App Router  
+- Enabling Row Level Security policies  
+- Setting up Supabase Realtime
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How I Solved Them
+- Used Supabase documentation for OAuth setup  
+- Used Supabase SSR client for authentication  
+- Added RLS policies in SQL editor  
+- Enabled realtime using publication SQL
 
-## Learn More
+## Live Demo
+PASTE_YOUR_VERCEL_URL
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## GitHub Repo
+https://github.com/pavitra2016/smart-bookmark-app
